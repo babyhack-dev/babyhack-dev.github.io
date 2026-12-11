@@ -32,7 +32,7 @@
   <section class="section wrap" id="screen" aria-labelledby="screen-title">
     <div class="intro"><p class="eyebrow">SCREEN TO SPREADSHEET</p><h2 id="screen-title">复制的不只是一段文字。</h2><p>从原图核对到整表粘贴，每一步都保留选择权。</p></div>
     <ol class="steps">
-      <li><span class="num">01</span><h3>框选，而不打扰</h3><p>按 <kbd>⌃⌘P</kbd> 框选屏幕。普通识别不改剪贴板；只想复制时，用 <kbd>⌃⇧⌘P</kbd>。</p></li>
+      <li><span class="num">01</span><h3>框选，而不打扰</h3><p>按 <kbd>⌃⌘P</kbd> 框选，按下鼠标后模式条自动收起。识别后按 Esc 或点空白退出，直接拖动可重新框选。普通识别不改剪贴板。</p></li>
       <li><span class="num">02</span><h3>回到原图核对</h3><p>在核对窗口点一个单元格，高亮它在原图的位置。数字或表头不对，可以直接修正。</p></li>
       <li><span class="num">03</span><h3>让行列对得上</h3><p>「复制表格」输出制表符分隔的行列，可粘贴到 Numbers 或 Excel。没有表格，仍可编辑文字。</p></li>
     </ol>
@@ -59,13 +59,13 @@
     <div class="details">
       <details open><summary>怎样安装？</summary><div><p>下载并解压 ZIP，在解压后的目录里运行随包安装脚本：</p><pre><code>cd VoiceIME-v4.0.0-macOS
 bash install.sh</code></pre><p>也可从 GitHub Release 下载 DMG。安装后由菜单栏图标打开工作台。</p></div></details>
-      <details><summary>哪些功能需要权限？</summary><div><p>从菜单栏或工作台侧栏打开「权限检查」，即可查看状态或前往系统授权。截图用屏幕录制，跨应用输入用辅助功能，录音用麦克风。处理已打开的图片文件不需要屏幕录制权限。</p></div></details>
+      <details><summary>哪些功能需要权限？</summary><div><p>启动时若缺少权限，会自动显示「权限检查」。只有点「去授权」才会请求系统许可；稍后也可从菜单栏或工作台侧栏打开。截图用屏幕录制，跨应用输入用辅助功能，录音用麦克风。处理已打开的图片文件不需要屏幕录制权限。</p></div></details>
       <details><summary>手动安装和应用内更新有什么区别？</summary><div><p>随包运行 <code>bash install.sh</code> 会保留现有权限记录。应用内更新先校验新包、替换应用，再重置 VoiceIME 的辅助功能、屏幕录制和麦克风权限并重启，不会清除账号或 API Key。仅需重置这三项权限时，使用 <code>bash install.sh reset-permissions</code>。</p></div></details>
       <details><summary>一定需要账号或系统智能吗？</summary><div><p>不需要。截图提取、系统朗读无需 API Key。系统听写和翻译可能需先下载语言资源。端侧智能回复与图片解释取决于设备、地区、语言和模型状态；不能使用时，其他工具仍可独立工作。</p></div></details>
       <details><summary>能接进快捷指令吗？</summary><div><p>在「快捷指令」中搜索 VoiceIME。将图片传给「提取图片文字」或「提取图片表格为 TSV」，将文字传给「中英互译」。不必模拟按键或先复制到剪贴板。</p></div></details>
     </div>
   </section>
-  <section class="wrap download" id="download" aria-labelledby="download-title"><div><p class="eyebrow">DOWNLOAD</p><h2 id="download-title">把工作台放进菜单栏。</h2><p><span class="release-version">v4.0.0 (101)</span> · Apple Silicon · macOS 27+</p></div><div class="download-actions"><a class="primary" href="/downloads/VoiceIME-v4.0.0-macOS.zip" download>下载 VoiceIME v4.0.0 ZIP</a><a class="inline" href="https://github.com/babyhack-dev/ime-ai/releases">发行记录 ↗</a></div></section>
+  <section class="wrap download" id="download" aria-labelledby="download-title"><div><p class="eyebrow">DOWNLOAD</p><h2 id="download-title">把工作台放进菜单栏。</h2><p><span class="release-version">v4.0.0 (103)</span> · Apple Silicon · macOS 27+</p></div><div class="download-actions"><a class="primary" href="/downloads/VoiceIME-v4.0.0-macOS.zip" download>下载 VoiceIME v4.0.0 ZIP</a><a class="inline" href="https://github.com/babyhack-dev/ime-ai/releases">发行记录 ↗</a></div></section>
 </main>
 <footer class="wrap"><span>VoiceIME for macOS</span><a href="https://github.com/babyhack-dev/ime-ai">GitHub 源码 ↗</a></footer>
 </body></html>
