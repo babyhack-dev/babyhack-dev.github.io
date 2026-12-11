@@ -45,13 +45,13 @@
     </div>
     <figure class="workspace-figure">
       <button class="preview-thumb" type="button" popovertarget="workspace-preview" aria-label="放大查看工作台内容区">
-        <picture><source media="(prefers-color-scheme: dark)" srcset="/assets/workspace/home-dark.webp"><img loading="lazy" src="/assets/workspace/home-light.webp" width="1360" height="566" alt="VoiceIME 安装版工作台的内容区：创作工具与本机服务并列对齐"></picture>
+        <picture><source media="(prefers-color-scheme: dark)" srcset="/assets/workspace/home-dark.webp"><img loading="lazy" src="/assets/workspace/home-light.webp" width="1360" height="1070" alt="VoiceIME 安装版默认宽度下的工作台：创作工具和本机服务自上而下排列"></picture>
       </button>
-      <figcaption><span>02 / 原生工作台 · 内容区</span><span>点图放大 ↗</span></figcaption>
+      <figcaption><span>02 / 工作台 · 默认宽度</span><span>点图放大 ↗</span></figcaption>
     </figure>
     <div popover="auto" id="workspace-preview" class="workspace-preview" role="dialog" aria-labelledby="workspace-preview-title">
       <div class="preview-bar"><strong id="workspace-preview-title">工作台</strong><button type="button" popovertarget="workspace-preview" popovertargetaction="hide" autofocus>关闭</button></div>
-      <picture><source media="(prefers-color-scheme: dark)" srcset="/assets/workspace/home-dark.webp"><img loading="lazy" src="/assets/workspace/home-light.webp" width="1360" height="566" alt="VoiceIME 安装版工作台，宽窗口并排列出创作工具和本机服务，收窄后自动切换为单列。"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="/assets/workspace/home-dark.webp"><img loading="lazy" src="/assets/workspace/home-light.webp" width="1360" height="1070" alt="882 点宽窗口中的工作台内容区：四个创作入口和两个本机服务，图标、标题和操作沿同一列对齐。"></picture>
     </div>
   </div></section>
   <section class="section wrap install" id="install" aria-labelledby="install-title">
@@ -59,12 +59,13 @@
     <div class="details">
       <details open><summary>怎样安装？</summary><div><p>下载并解压 ZIP，在解压后的目录里运行随包安装脚本：</p><pre><code>cd VoiceIME-v4.0.0-macOS
 bash install.sh</code></pre><p>也可从 GitHub Release 下载 DMG。安装后由菜单栏图标打开工作台。</p></div></details>
-      <details><summary>哪些功能需要权限？</summary><div><p>框选屏幕需要屏幕录制许可；应用音频、麦克风以及跨应用输入分别使用对应的系统权限。只处理手动打开的图片文件，不需要屏幕录制权限。</p></div></details>
+      <details><summary>哪些功能需要权限？</summary><div><p>从菜单栏或工作台侧栏打开「权限检查」，即可查看状态或前往系统授权。截图用屏幕录制，跨应用输入用辅助功能，录音用麦克风。处理已打开的图片文件不需要屏幕录制权限。</p></div></details>
+      <details><summary>手动安装和应用内更新有什么区别？</summary><div><p>随包运行 <code>bash install.sh</code> 会保留现有权限记录。应用内更新先校验新包、替换应用，再重置 VoiceIME 的辅助功能、屏幕录制和麦克风权限并重启，不会清除账号或 API Key。仅需重置这三项权限时，使用 <code>bash install.sh reset-permissions</code>。</p></div></details>
       <details><summary>一定需要账号或系统智能吗？</summary><div><p>不需要。截图提取、系统朗读无需 API Key。系统听写和翻译可能需先下载语言资源。端侧智能回复与图片解释取决于设备、地区、语言和模型状态；不能使用时，其他工具仍可独立工作。</p></div></details>
       <details><summary>能接进快捷指令吗？</summary><div><p>在「快捷指令」中搜索 VoiceIME。将图片传给「提取图片文字」或「提取图片表格为 TSV」，将文字传给「中英互译」。不必模拟按键或先复制到剪贴板。</p></div></details>
     </div>
   </section>
-  <section class="wrap download" id="download" aria-labelledby="download-title"><div><p class="eyebrow">DOWNLOAD</p><h2 id="download-title">把工作台放进菜单栏。</h2><p><span class="release-version">v4.0.0 (100)</span> · Apple Silicon · macOS 27+</p></div><div class="download-actions"><a class="primary" href="/downloads/VoiceIME-v4.0.0-macOS.zip" download>下载 VoiceIME v4.0.0 ZIP</a><a class="inline" href="https://github.com/babyhack-dev/ime-ai/releases">发行记录 ↗</a></div></section>
+  <section class="wrap download" id="download" aria-labelledby="download-title"><div><p class="eyebrow">DOWNLOAD</p><h2 id="download-title">把工作台放进菜单栏。</h2><p><span class="release-version">v4.0.0 (101)</span> · Apple Silicon · macOS 27+</p></div><div class="download-actions"><a class="primary" href="/downloads/VoiceIME-v4.0.0-macOS.zip" download>下载 VoiceIME v4.0.0 ZIP</a><a class="inline" href="https://github.com/babyhack-dev/ime-ai/releases">发行记录 ↗</a></div></section>
 </main>
 <footer class="wrap"><span>VoiceIME for macOS</span><a href="https://github.com/babyhack-dev/ime-ai">GitHub 源码 ↗</a></footer>
 </body></html>
