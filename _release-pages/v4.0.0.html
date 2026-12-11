@@ -43,7 +43,16 @@
       <div><dt>只听一个应用</dt><dd>实时字幕可选择麦克风、系统声音或指定应用；使用已准备好的系统语音与翻译语言。</dd></div>
       <div><dt>让水印避开主体</dt><dd>在独立画布上选择主体、排版水印，再导出。保护区域同样应用于成品。</dd></div></dl>
     </div>
-    <figure class="workspace-figure"><picture><source media="(prefers-color-scheme: dark)" srcset="/assets/workspace/home-dark.webp"><img loading="lazy" src="/assets/workspace/home-light.webp" width="800" height="738" alt="VoiceIME 原生工作台，集中提供屏幕提取、实时字幕、图片水印和本机服务"></picture><figcaption>02 / 原生工作台</figcaption></figure>
+    <figure class="workspace-figure">
+      <button class="preview-thumb" type="button" popovertarget="workspace-preview" aria-label="放大查看工作台内容区">
+        <picture><source media="(prefers-color-scheme: dark)" srcset="/assets/workspace/home-dark.webp"><img loading="lazy" src="/assets/workspace/home-light.webp" width="1360" height="566" alt="VoiceIME 安装版工作台的内容区：创作工具与本机服务并列对齐"></picture>
+      </button>
+      <figcaption><span>02 / 原生工作台 · 内容区</span><span>点图放大 ↗</span></figcaption>
+    </figure>
+    <div popover="auto" id="workspace-preview" class="workspace-preview" role="dialog" aria-labelledby="workspace-preview-title">
+      <div class="preview-bar"><strong id="workspace-preview-title">工作台</strong><button type="button" popovertarget="workspace-preview" popovertargetaction="hide" autofocus>关闭</button></div>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="/assets/workspace/home-dark.webp"><img loading="lazy" src="/assets/workspace/home-light.webp" width="1360" height="566" alt="VoiceIME 安装版工作台，宽窗口并排列出创作工具和本机服务，收窄后自动切换为单列。"></picture>
+    </div>
   </div></section>
   <section class="section wrap install" id="install" aria-labelledby="install-title">
     <div class="intro"><p class="eyebrow">GET STARTED</p><h2 id="install-title">第一次打开。</h2></div>
