@@ -1,249 +1,71 @@
 <!doctype html>
 <html lang="zh-CN">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>VoiceIME · macOS 智能语音输入法</title>
-    <meta
-      name="description"
-      content="VoiceIME 是面向 macOS 的智能语音输入法，提供语音输入、智能回复、智能发声、智能 OCR 与智能变音能力。"
-    />
-    <link rel="stylesheet" href="styles.css" />
-  </head>
-  <body>
-    <div class="page-shell">
-      <header class="site-header">
-        <nav class="nav container">
-          <a class="brand" href="#top" aria-label="VoiceIME 首页">
-            <span class="brand-mark">V</span>
-            <span>VoiceIME</span>
-          </a>
-          <div class="nav-links">
-            <a href="#overview">概览</a>
-            <a href="#preview">产品预览</a>
-            <a href="#capabilities">核心功能</a>
-            <a href="#download">下载</a>
-          </div>
-          <div class="nav-actions">
-            <a class="nav-link-secondary" href="https://github.com/babyhack-dev" target="_blank" rel="noreferrer">GitHub 作者主页</a>
-            <a class="nav-button" href="#download">立即下载</a>
-          </div>
-        </nav>
-      </header>
-
-      <main>
-        <section class="hero-section" id="top">
-          <div class="hero-glow hero-glow-a"></div>
-          <div class="hero-glow hero-glow-b"></div>
-          <div class="container hero-grid">
-            <div class="hero-copy">
-              <span class="eyebrow">VoiceIME for macOS</span>
-              <h1>面向高效表达的智能语音输入法。</h1>
-              <p class="hero-desc">
-                VoiceIME 以菜单栏与全局快捷键为入口，整合语音输入、智能回复、智能发声、智能 OCR 与智能变音能力，帮助用户在 macOS 上完成输入、理解、生成与表达。产品目前处于正式发布准备阶段，开源计划将通过作者 GitHub 主页同步。
-              </p>
-              <div class="hero-actions">
-                <a class="button primary" href="#download">下载 VoiceIME</a>
-                <a class="button secondary" href="#preview">查看界面预览</a>
-              </div>
-              <div class="hero-meta" aria-label="产品特性">
-                <span>原生 macOS</span>
-                <span>菜单栏常驻</span>
-                <span>Local + HTTP</span>
-                <span>角色系统</span>
-                <span>即将开源</span>
-              </div>
-            </div>
-
-            <div class="hero-showcase" id="overview">
-              <div class="hero-card">
-                <div class="mac-dots"><span></span><span></span><span></span></div>
-                <div class="hero-preview-shell">
-                  <img src="assets/previews/voice-input.png" alt="VoiceIME 语音输入设置界面" />
-                </div>
-              </div>
-              <div class="floating-panel panel-reply">
-                <span>智能回复</span>
-                <strong>理解上下文，快速生成可用回复</strong>
-              </div>
-              <div class="floating-panel panel-ocr">
-                <span>智能 OCR</span>
-                <strong>识别文字与二维码，衔接后续处理</strong>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <section class="section container feature-strip" aria-label="核心能力速览">
-          <article><b>语音输入法</b><span>说话即输入，支持本地与在线识别配置。</span></article>
-          <article><b>智能回复</b><span>基于角色生成回复、翻译与润色内容。</span></article>
-          <article><b>智能发声</b><span>将文字转换为自然语音，支持试听与输出链路。</span></article>
-          <article><b>智能 OCR</b><span>识别截图文字与二维码，提升桌面信息处理效率。</span></article>
-          <article><b>智能变音</b><span>独立配置识别、角色与发声，形成完整变音流程。</span></article>
-        </section>
-
-        <section class="section container preview-section" id="preview">
-          <div class="section-heading section-heading--wide">
-            <span class="eyebrow soft">Product Preview</span>
-            <h2>产品界面轮转预览。</h2>
-            <p>以下预览展示 VoiceIME 当前核心设置页与角色系统。界面结构贴近真实使用路径，便于下载前快速了解产品形态。</p>
-          </div>
-
-          <div class="preview-carousel" aria-label="VoiceIME 产品功能轮播预览图">
-            <div class="carousel-frame">
-              <div class="carousel-track">
-                <figure class="slide">
-                  <img src="assets/previews/voice-input.png" alt="语音输入功能预览" />
-                  <figcaption><b>语音输入</b><span>本地 SenseVoice、录音来源、文本润色与注入方式统一配置。</span></figcaption>
-                </figure>
-                <figure class="slide">
-                  <img src="assets/previews/smart-reply.png" alt="智能回复功能预览" />
-                  <figcaption><b>智能回复</b><span>复用认证状态，选择回复角色并配置模型参数。</span></figcaption>
-                </figure>
-                <figure class="slide">
-                  <img src="assets/previews/smart-speech.png" alt="智能发声功能预览" />
-                  <figcaption><b>智能发声</b><span>支持 HTTP / Local provider、声音设计、试听文本与播放设备。</span></figcaption>
-                </figure>
-                <figure class="slide">
-                  <img src="assets/previews/voice-transform.png" alt="智能变音功能预览" />
-                  <figcaption><b>智能变音</b><span>独立配置输入识别与发声链路，覆盖按住说话后的处理流程。</span></figcaption>
-                </figure>
-                <figure class="slide">
-                  <img src="assets/previews/speech-roles.png" alt="发言角色功能预览" />
-                  <figcaption><b>发言角色</b><span>按场景维护润色提示词，支持激活、编辑、排序与模板恢复。</span></figcaption>
-                </figure>
-                <figure class="slide">
-                  <img src="assets/previews/reply-roles.png" alt="回复角色功能预览" />
-                  <figcaption><b>回复角色</b><span>多角色并发生成回复，覆盖沟通、翻译与快速判断场景。</span></figcaption>
-                </figure>
-              </div>
-            </div>
-            <div class="carousel-dots" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span></div>
-          </div>
-        </section>
-
-        <section class="section container" id="capabilities">
-          <div class="section-heading">
-            <span class="eyebrow soft">Capabilities</span>
-            <h2>覆盖输入、回复、识别、发声与变音的完整能力。</h2>
-            <p>VoiceIME 将高频桌面表达任务集中到同一套原生工作流中，配置清晰，触发迅速，结果可直接进入当前应用。</p>
-          </div>
-          <div class="capability-grid">
-            <article class="capability-card accent-blue">
-              <span class="card-kicker">Voice Input</span>
-              <h3>语音输入法</h3>
-              <p>通过快捷键启动录音，自动完成语音识别、文本润色与内容注入。支持 HTTP provider 与本地 SenseVoice 方案。</p>
-            </article>
-            <article class="capability-card accent-violet">
-              <span class="card-kicker">Smart Reply</span>
-              <h3>智能回复</h3>
-              <p>基于选中文本或当前输入生成自然回复。支持多角色并发、翻译、润色与结构化输出。</p>
-            </article>
-            <article class="capability-card accent-cyan">
-              <span class="card-kicker">Smart Speech</span>
-              <h3>智能发声</h3>
-              <p>将文本转换为语音内容，支持 Edge TTS、VoxCPM Remote、本地发声链路、试听与播放设备选择。</p>
-            </article>
-            <article class="capability-card accent-green">
-              <span class="card-kicker">Smart OCR</span>
-              <h3>智能 OCR</h3>
-              <p>识别截图中的文字与二维码信息，将桌面内容快速转为可复制、可处理、可继续生成的文本。</p>
-            </article>
-            <article class="capability-card accent-orange">
-              <span class="card-kicker">Voice Transform</span>
-              <h3>智能变音</h3>
-              <p>为变音场景独立配置 STT、角色与发声 provider，按住说话后输出目标声音，适配直播、会议与内容创作。</p>
-            </article>
-          </div>
-        </section>
-
-        <section class="section container premium-section">
-          <div class="premium-shell">
-            <div class="premium-copy">
-              <span class="eyebrow soft">Native Workflow</span>
-              <h2>为 macOS 桌面工作流设计。</h2>
-              <p>VoiceIME 将菜单栏、快捷键、设置中心、历史记录与角色系统连接为稳定的产品体验。用户可以快速触发，也可以长期维护个性化配置。</p>
-            </div>
-            <div class="premium-points">
-              <div class="premium-point"><strong>菜单栏常驻</strong><p>核心动作保持可达，适合高频输入与即时表达。</p></div>
-              <div class="premium-point"><strong>角色驱动</strong><p>发言角色与回复角色分工明确，场景切换更高效。</p></div>
-              <div class="premium-point"><strong>本地与在线并行</strong><p>按能力选择 Local 或 HTTP provider，适配不同部署偏好。</p></div>
-            </div>
-          </div>
-        </section>
-
-        <section class="section container download-section" id="download">
-          <div class="download-layout">
-            <div class="download-copy">
-              <span class="eyebrow soft">Download</span>
-              <h2>立即体验 VoiceIME。</h2>
-              <p>发布包提供 ZIP 与 DMG 两种安装路径。下载 ZIP 后，可运行 <code>install.sh</code>，也可打开其中的 <code>VoiceIME.dmg</code> 完成图形化安装。</p>
-              <div class="download-steps">
-                <div class="download-step"><b>1</b><span>下载并解压发布包</span></div>
-                <div class="download-step"><b>2</b><span>运行 <code>./install.sh</code> 或打开 DMG</span></div>
-                <div class="download-step"><b>3</b><span>按照系统提示完成权限授权</span></div>
-              </div>
-            </div>
-            <aside class="release-card">
-              <div class="release-meta-label">当前发布版本</div>
-              <div class="release-version">v3.5.1 (99)</div>
-              <div class="release-badges">
-                <span>内含 install.sh + DMG</span>
-                <span>包含最新 3.5.1</span>
-              </div>
-              <a class="button primary release-download" href="downloads/VoiceIME-v3.5.1-macOS.zip" target="_blank" rel="noreferrer">下载 VoiceIME v3.5.1 ZIP</a>
-              <p class="release-subtitle">发布包文件名：<code>VoiceIME-v3.5.1-macOS.zip</code></p>
-              <div class="release-terminal">
-                <div class="mac-dots small-bar"><span></span><span></span><span></span></div>
-                <code>
-                  unzip VoiceIME-v3.5.1-macOS.zip<br />
-                  cd VoiceIME-v3.5.1-macOS<br />
-                  ./install.sh
-                </code>
-              </div>
-              <a class="release-link" href="https://github.com/babyhack-dev" target="_blank" rel="noreferrer">访问作者主页</a>
-            </aside>
-          </div>
-        </section>
-
-        <section class="section container faq-section">
-          <div class="section-heading">
-            <span class="eyebrow soft">FAQ</span>
-            <h2>常见问题</h2>
-            <p>以下内容帮助用户快速完成安装前评估。</p>
-          </div>
-          <div class="faq-grid">
-            <details class="faq-item" open>
-              <summary>VoiceIME 适合哪些场景？</summary>
-              <p>适合聊天沟通、邮件处理、文档整理、截图取字、翻译润色、朗读、变音输出与辅助表达等桌面场景。</p>
-            </details>
-            <details class="faq-item">
-              <summary>VoiceIME 是否开源？</summary>
-              <p>VoiceIME 目前处于开源准备阶段。开源信息、发布动态与后续说明将通过作者 GitHub 主页同步。</p>
-            </details>
-            <details class="faq-item">
-              <summary>支持哪些接入方式？</summary>
-              <p>VoiceIME 支持在线服务与本地运行时，可按功能选择 HTTP provider 或 Local provider。</p>
-            </details>
-            <details class="faq-item">
-              <summary>产品预览对应真实功能界面吗？</summary>
-              <p>官网预览基于当前产品功能结构与真实页面语义组织，展示下载后的主要配置路径。</p>
-            </details>
-            <details class="faq-item">
-              <summary>首次安装后需要完成哪些配置？</summary>
-              <p>启动应用后，根据系统提示授权录音、辅助功能、屏幕录制等必要权限，即可使用核心能力。</p>
-            </details>
-          </div>
-        </section>
-      </main>
-
-      <footer class="footer container">
-        <div><strong>VoiceIME</strong><p>macOS 智能语音输入法</p></div>
-        <div class="footer-links">
-          <a href="#top">回到顶部 ↑</a>
-          <a href="https://github.com/babyhack-dev" target="_blank" rel="noreferrer">GitHub 作者主页</a>
-        </div>
-      </footer>
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="VoiceIME 4 是面向 macOS 27 的菜单栏工作台：框选并核对表格、在原输入框听写、为指定应用生成实时字幕。">
+  <title>VoiceIME 4 · 屏幕与声音的 Mac 工作台</title>
+  <link rel="icon" href="/assets/workspace/icon.png"><link rel="stylesheet" href="/assets/workspace/home.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">跳到正文</a>
+<header><nav class="wrap" aria-label="主导航">
+  <a class="brand" href="#top"><img src="/assets/workspace/icon.png" width="32" height="32" alt="">VoiceIME</a>
+  <div class="links"><a href="#screen">屏幕提取</a><a href="#voice">声音与工具</a><a href="#install">安装说明</a></div>
+  <a class="nav-dl" href="#download">下载<span aria-hidden="true"> ↓</span></a>
+</nav></header>
+<main id="main">
+  <section class="hero wrap" aria-labelledby="headline">
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="signal" aria-hidden="true"></span>VOICEIME FOR MAC</p>
+      <h1 id="headline">屏幕上的内容，<br><em>拿来就能用。</em></h1>
+      <p class="lead">框出一张报价表，核对单元格，粘贴到电子表格。也可以随时听写，让声音回到刚才的输入框。</p>
+      <div class="buttons"><a class="primary" href="/downloads/VoiceIME-v4.0.0-macOS.zip" download aria-label="下载 VoiceIME v4.0.0 ZIP">下载 Mac 版 <span aria-hidden="true">↓</span></a><a class="inline" href="#screen">看看怎么用 <span aria-hidden="true">↘</span></a></div>
+      <p class="meta">macOS 27 或更新版本<span>·</span>Apple Silicon</p>
     </div>
-  </body>
-</html>
+    <figure class="hero-figure">
+      <div class="window"><div class="windowbar" aria-hidden="true"><i></i><i></i><i></i><span>VoiceIME · 屏幕提取</span></div>
+        <img class="capture" src="/assets/workspace/screen.webp" width="1500" height="765" alt="VoiceIME 实际界面：左侧是中英文报价单原图，右侧是提取出的四列表格及复制表格按钮" fetchpriority="high"></div>
+      <figcaption><span>01 / 屏幕提取</span><span>真实界面 · 示例报价单</span></figcaption>
+    </figure>
+  </section>
+  <section class="section wrap" id="screen" aria-labelledby="screen-title">
+    <div class="intro"><p class="eyebrow">SCREEN TO SPREADSHEET</p><h2 id="screen-title">复制的不只是一段文字。</h2><p>从原图核对到整表粘贴，每一步都保留选择权。</p></div>
+    <ol class="steps">
+      <li><span class="num">01</span><h3>框选，而不打扰</h3><p>按 <kbd>⌃⌘P</kbd> 框选，按下鼠标后模式条自动收起。识别后按 Esc 或点空白退出，直接拖动可重新框选。普通识别不改剪贴板。</p></li>
+      <li><span class="num">02</span><h3>回到原图核对</h3><p>在核对窗口点一个单元格，高亮它在原图的位置。数字或表头不对，可以直接修正。</p></li>
+      <li><span class="num">03</span><h3>让行列对得上</h3><p>「复制表格」输出制表符分隔的行列，可粘贴到 Numbers 或 Excel。没有表格，仍可编辑文字。</p></li>
+    </ol>
+  </section>
+  <section class="section soft" id="voice" aria-labelledby="voice-title"><div class="wrap duo">
+    <div class="feature-copy"><p class="eyebrow">THE WORKSPACE</p><h2 id="voice-title">同一个入口，<br>接住声音与图片。</h2>
+      <dl><div><dt>听写到原处</dt><dd>点按 Option 开始与停止。焦点改变时，保留可复制的草稿，不往另一个窗口输入。</dd></div>
+      <div><dt>只听一个应用</dt><dd>实时字幕可选择麦克风、系统声音或指定应用；使用已准备好的系统语音与翻译语言。</dd></div>
+      <div><dt>让水印避开主体</dt><dd>在独立画布上选择主体、排版水印，再导出。保护区域同样应用于成品。</dd></div></dl>
+    </div>
+    <figure class="workspace-figure">
+      <button class="preview-thumb" type="button" popovertarget="workspace-preview" aria-label="放大查看工作台内容区">
+        <picture><source media="(prefers-color-scheme: dark)" srcset="/assets/workspace/home-dark.webp"><img loading="lazy" src="/assets/workspace/home-light.webp" width="1360" height="1070" alt="VoiceIME 安装版默认宽度下的工作台：创作工具和本机服务自上而下排列"></picture>
+      </button>
+      <figcaption><span>02 / 工作台 · 默认宽度</span><span>点图放大 ↗</span></figcaption>
+    </figure>
+    <div popover="auto" id="workspace-preview" class="workspace-preview" role="dialog" aria-labelledby="workspace-preview-title">
+      <div class="preview-bar"><strong id="workspace-preview-title">工作台</strong><button type="button" popovertarget="workspace-preview" popovertargetaction="hide" autofocus>关闭</button></div>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="/assets/workspace/home-dark.webp"><img loading="lazy" src="/assets/workspace/home-light.webp" width="1360" height="1070" alt="882 点宽窗口中的工作台内容区：四个创作入口和两个本机服务，图标、标题和操作沿同一列对齐。"></picture>
+    </div>
+  </div></section>
+  <section class="section wrap install" id="install" aria-labelledby="install-title">
+    <div class="intro"><p class="eyebrow">GET STARTED</p><h2 id="install-title">第一次打开。</h2></div>
+    <div class="details">
+      <details open><summary>怎样安装？</summary><div><p>下载并解压 ZIP，在终端中进入解压文件夹的上一级目录，然后运行以下命令。</p><pre><code>cd VoiceIME-v4.0.0-macOS
+bash install.sh</code></pre><p>也可从 GitHub Release 下载 DMG。安装后由菜单栏图标打开工作台。</p></div></details>
+      <details><summary>哪些功能需要权限？</summary><div><p>在菜单栏打开「权限检查」，按需点「请求授权」。写回文字和单按 Option 需要「设备控制和数据访问」，听写需要「麦克风」，框选截图需要「录屏与系统录音」。回到应用后，已授权项会显示绿色勾选。直接导入图片无需录屏权限。</p></div></details>
+      <details><summary>手动安装和应用内更新有什么区别？</summary><div><p>随包运行 <code>bash install.sh</code> 会保留现有权限记录。应用内更新先校验新包、替换应用，再重置 VoiceIME 的辅助功能、屏幕录制和麦克风权限并重启，不会清除账号或 API Key。仅需重置这三项权限时，使用 <code>bash install.sh reset-permissions</code>。</p></div></details>
+      <details><summary>一定需要账号或系统智能吗？</summary><div><p>不需要。截图提取、系统朗读无需 API Key。系统听写和翻译可能需先下载语言资源。端侧智能回复与图片解释取决于设备、地区、语言和模型状态；不能使用时，其他工具仍可独立工作。</p></div></details>
+      <details><summary>能接进快捷指令吗？</summary><div><p>在「快捷指令」中搜索 VoiceIME。将图片传给「提取图片文字」或「提取图片表格为 TSV」，将文字传给「中英互译」。不必模拟按键或先复制到剪贴板。</p></div></details>
+    </div>
+  </section>
+  <section class="wrap download" id="download" aria-labelledby="download-title"><div><p class="eyebrow">DOWNLOAD</p><h2 id="download-title">把工作台放进菜单栏。</h2><p><span class="release-version">v4.0.0 (104)</span> · Apple Silicon · macOS 27+</p></div><div class="download-actions"><a class="primary" href="/downloads/VoiceIME-v4.0.0-macOS.zip" download>下载 VoiceIME v4.0.0 ZIP</a><a class="inline" href="https://github.com/babyhack-dev/ime-ai/releases">发行记录 ↗</a></div></section>
+</main>
+<footer class="wrap"><span>VoiceIME for macOS</span><a href="https://github.com/babyhack-dev/ime-ai">GitHub 源码 ↗</a></footer>
+</body></html>

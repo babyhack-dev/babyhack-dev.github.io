@@ -1,7 +1,9 @@
 {
-  "version": "3.5.1",
-  "build": "99",
-  "url": "https://babyhack-dev.github.io/downloads/VoiceIME-v3.5.1-macOS.zip",
-  "publishedAt": "2026-10-05",
-  "notesMarkdown": "# VoiceIME v3.5.1\n\n发布时间：2026-10-05\n\n## 更新内容\n\n- fix: add optional watermark image compression in v3.5.1\n- docs: point downloads to published v3.5.0 release"
+  "version": "4.0.0",
+  "build": "104",
+  "url": "https://babyhack.indevs.in/downloads/VoiceIME-v4.0.0-macOS.zip",
+  "publishedAt": "2026-12-12",
+  "sha256": "0a3b6668fd5199983c442c550ea53398d9e740256592db476bb9ddccef12f364",
+  "size": 17963414,
+  "notesMarkdown": "# VoiceIME v4.0.0\n\n发布时间：2026-12-12\n\n## 更新内容\n\n- release: 发布适用于 macOS 27 的 VoiceIME 4.0.0（104）\n- docs: 更新 VoiceIME 协作、验证与发布约定\n- fix: 避免连续发声时误清虚拟麦克风音频，精简驱动打包流程\n- fix: 保留已授权项并显示绿色勾选，录屏置底，精简权限检查交互\n- feat: 优化按需授权、连续听写与字幕采集，精简设置和角色界面\n- fix: 稳定 OCR 框选、退出与重开并恢复启动权限检查\n- feat: 采用 882 点默认工作台并验证应用更新和权限重置\n- feat: 收紧工作台默认尺寸并统一工具、设置和历史的轻量式布局\n- feat: 面向 macOS 27 重构原生工作台、截图取表、系统听写与应用字幕\n- docs: point downloads to published v3.5.1 release"
 }
