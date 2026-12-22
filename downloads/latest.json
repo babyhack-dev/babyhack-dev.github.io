@@ -1,9 +1,9 @@
 {
-  "version": "4.0.3",
-  "build": "107",
-  "url": "https://babyhack.indevs.in/downloads/VoiceIME-v4.0.3-macOS.zip",
+  "version": "4.0.4",
+  "build": "108",
+  "url": "https://babyhack.indevs.in/downloads/VoiceIME-v4.0.4-macOS.zip",
   "publishedAt": "2026-12-22",
-  "sha256": "6f1ab5679ca21f41734fff33d3ef77b557ec27c62d5a4af8bfde25dc056c5898",
-  "size": 17944361,
-  "notesMarkdown": "# VoiceIME v4.0.3\n\n发布时间：2026-12-22\n\n## 更新内容\n\n- fix: 缩短截图文字识别的等待时间，修复按 Esc 偶尔无法退出和重选时旧结果干扰的问题\n- docs: 更新 VoiceIME v4.0.2 正式版下载链接"
+  "sha256": "8f62d76084ae9edb14168304273db96ea5e10821056147c24006555efe51705b",
+  "size": 38130833,
+  "notesMarkdown": "# VoiceIME v4.0.4\n\n发布时间：2026-12-22\n\n## 更新内容\n\n- fix: 截图文字识别改用内置离线模型，解决首次识别超时，支持后台识别和 Esc 取消\n- docs: 更新 VoiceIME v4.0.3 正式版下载链接"
 }
