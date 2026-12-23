@@ -1,9 +1,9 @@
 {
-  "version": "4.0.6",
-  "build": "110",
-  "url": "https://babyhack.indevs.in/downloads/VoiceIME-v4.0.6-macOS.zip",
+  "version": "4.0.7",
+  "build": "111",
+  "url": "https://babyhack.indevs.in/downloads/VoiceIME-v4.0.7-macOS.zip",
   "publishedAt": "2026-12-23",
-  "sha256": "8e1445f90b30722a8cdf508f1dbd4c7e92e0eb871fb53e5409a63f35e6495ceb",
-  "size": 37915163,
-  "notesMarkdown": "# VoiceIME v4.0.6\n\n发布时间：2026-12-23\n\n## 更新内容\n\n- fix: 恢复智能回复窗口拖动，合并重复操作，移除菜单栏快速启动入口和设置图标\n- feat: 统一发声与变音的布局，精简权限页，日志按时间倒序显示并可暂停跟随\n- fix: 水印重置可清空图片和编辑内容，左右面板等高并适配窄窗口\n- docs: 更新 VoiceIME v4.0.5 正式版下载链接"
+  "sha256": "fc3637440a4995513ccc6502e03712ad66067d62822893b947a8bfafd8c3fceb",
+  "size": 37928369,
+  "notesMarkdown": "# VoiceIME v4.0.7\n\n发布时间：2026-12-23\n\n## 更新内容\n\n- 统一所有回复角色的选择，支持换角色重答，再点二维码按钮或卡片上的 × 即可收起\n- 智能回复支持选中一条回答连续追问，换角色后仍可沿用上文\n- docs: 更新 VoiceIME v4.0.6 正式版下载链接"
 }
