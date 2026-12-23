@@ -1,9 +1,9 @@
 {
-  "version": "4.0.7",
-  "build": "111",
-  "url": "https://babyhack.indevs.in/downloads/VoiceIME-v4.0.7-macOS.zip",
+  "version": "4.0.8",
+  "build": "112",
+  "url": "https://babyhack.indevs.in/downloads/VoiceIME-v4.0.8-macOS.zip",
   "publishedAt": "2026-12-23",
-  "sha256": "fc3637440a4995513ccc6502e03712ad66067d62822893b947a8bfafd8c3fceb",
-  "size": 37928369,
-  "notesMarkdown": "# VoiceIME v4.0.7\n\n发布时间：2026-12-23\n\n## 更新内容\n\n- 统一所有回复角色的选择，支持换角色重答，再点二维码按钮或卡片上的 × 即可收起\n- 智能回复支持选中一条回答连续追问，换角色后仍可沿用上文\n- docs: 更新 VoiceIME v4.0.6 正式版下载链接"
+  "sha256": "cd2a0fc8b509a4249e8f0b0634202736c783633c54da0555ec80429c846f05bd",
+  "size": 37951134,
+  "notesMarkdown": "# VoiceIME v4.0.8\n\n发布时间：2026-12-23\n\n## 更新内容\n\n- 修复智能回复和智能发声在终端中读不到选中文字的问题\n- docs: 更新 VoiceIME v4.0.7 正式版下载链接"
 }
