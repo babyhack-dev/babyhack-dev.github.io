@@ -1,9 +1,9 @@
 {
-  "version": "4.0.4",
-  "build": "108",
-  "url": "https://babyhack.indevs.in/downloads/VoiceIME-v4.0.4-macOS.zip",
-  "publishedAt": "2026-12-22",
-  "sha256": "8f62d76084ae9edb14168304273db96ea5e10821056147c24006555efe51705b",
-  "size": 38130833,
-  "notesMarkdown": "# VoiceIME v4.0.4\n\n发布时间：2026-12-22\n\n## 更新内容\n\n- fix: 截图文字识别改用内置离线模型，解决首次识别超时，支持后台识别和 Esc 取消\n- docs: 更新 VoiceIME v4.0.3 正式版下载链接"
+  "version": "4.0.5",
+  "build": "109",
+  "url": "https://babyhack.indevs.in/downloads/VoiceIME-v4.0.5-macOS.zip",
+  "publishedAt": "2026-12-23",
+  "sha256": "d1f131ca8d17b2e7804218df38052ad7aff181d7cbc51922b7772a12e1e54ea2",
+  "size": 37997276,
+  "notesMarkdown": "# VoiceIME v4.0.5\n\n发布时间：2026-12-23\n\n## 更新内容\n\n- feat: 精简工作台和侧栏，合并历史、角色与应用设置，改善中英文和窄窗口布局\n- fix: 改进权限拖入提示，重复添加无效时可确认清除对应的旧授权记录\n- docs: 更新 VoiceIME v4.0.4 正式版下载链接"
 }
